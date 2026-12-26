@@ -4,9 +4,9 @@ title: Pipo Privacy Policy
 
 # Pipo Privacy Policy
 
-**Last updated:** December 25, 2026
+**Last updated:** December 26, 2026
 
-Pipo is a free learning game for children in Grades 1 to 3 (ages 6 to 9). It has math, reading and Filipino questions, a two-player Tug of War game and a picture guessing game.
+Pipo is a free learning game for children in Grades 1 to 3 (ages 6 to 9). It has learning games for math, reading and Filipino, games for two players, story books and a sticker book.
 
 This policy explains what Pipo does with information. In short, **Pipo collects nothing.**
 
@@ -41,7 +41,14 @@ None of this is personal information, and none of it ever leaves the device. Uni
 
 ## Device permissions
 
-Pipo uses only one Android permission: **vibration**, for a small buzz when a button is tapped. It does not use the camera, microphone, contacts, location or files.
+Pipo never shows a pop-up asking for permission. The Android app has only a few basic permissions that Android gives without asking, and none of them can reach personal information:
+
+- **Vibration**, for a small buzz when a button is tapped.
+- **Change audio settings**, which the sound player uses to play Pipo's sounds. Pipo cannot record anything.
+- **View network status** and **keep the phone awake**, which come with the tools Pipo is built with, such as its sound player. Network status can only show whether the phone is online. Pipo has no permission to use the internet, so it cannot use the connection or send anything.
+- One internal permission that only lets the parts of Pipo talk to each other.
+
+Pipo does not use the camera, microphone, contacts, location or files.
 
 ## Settings for grown-ups
 
