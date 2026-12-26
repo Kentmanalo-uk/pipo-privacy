@@ -57,5 +57,4 @@ If this policy ever changes, the new version will be posted on this page with a 
 
 ## Contact
 
-If you have any questions about this policy, please email: **[kentmanalo85@gmail..com]**
-
+If you have any questions about this policy, please email: **kentmanalo85@gmail.com**
